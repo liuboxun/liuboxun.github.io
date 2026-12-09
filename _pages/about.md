@@ -17,8 +17,7 @@ My research interests include AI-empowered wireless system design. Specifically,
 
 1. **Boxun Liu**, Xuanyu Liu, Shijian Gao, Xiang Cheng, and Liuqing Yang, "WiFo-INR: A Wireless Foundation Model Based on Implicit Neural Representations," arXiv 2026. [[arXiv](https://arxiv.org/abs/2608.08033)]
 2. Xiang Cheng, **Boxun Liu**, Xuanyu Liu, and Xuesong Cai, "Large Wireless Foundation Models: Stronger over Bigger", arXiv 2026. [[arXiv](https://arxiv.org/pdf/2601.10963)]
-3. Xuanyu Liu, Shijian Gao, **Boxun Liu**, Xiang Cheng, and Liuqing Yang, "WiFo-MiSAC: A Wireless Foundation Model for Multimodal Sensing and Communication Integration via Synesthesia of Machines (SoM)", arXiv 2026. [[arXiv](https://arxiv.org/abs/2604.18255)]
-4. Xinyu Pan, **Boxun Liu**, Chen Chen, and Xiang Cheng, "WiFo-D: Wireless Foundation Model Based on Discrete Representations," arXiv 2026. [[arXiv](https://arxiv.org/abs/2611.25378)]
+3. Xinyu Pan, **Boxun Liu**, Chen Chen, and Xiang Cheng, "WiFo-D: Wireless Foundation Model Based on Discrete Representations," arXiv 2026. [[arXiv](https://arxiv.org/abs/2611.25378)]
 
 
 
@@ -38,10 +37,11 @@ My research interests include AI-empowered wireless system design. Specifically,
 7. 程翔，李思江，**刘伯珣**，刘恩嵩，黄子蔚，文韦博，刘轩宇，机器联觉赋能网联具身智能，科学通报，2026. [[Paper](https://www.sciengine.com/CSB/doi/10.1360/CSB-2026-0654)]
 8. Xuanyu Liu, Shijian Gao, **Boxun Liu**, Xiang Cheng, and Liuqing Yang, "WiFo-CF: Wireless Foundation Model for CSI Feedback", accepted for **IEEE Transactions on Wireless Communications**, 2025. [[Paper](https://ieeexplore.ieee.org/document/11479626)][[arXiv](https://arxiv.org/abs/2508.04068)]
 9. Xuanyu Liu, Shijian Gao, **Boxun Liu**, Xiang Cheng, and Liuqing Yang, "LLM4WM: Adapting LLM for Wireless Multi-Tasking", **IEEE Transactions on Machine Learning in Communications and Networking**, vol. 3, pp. 835-847, Jul. 2025. [[Paper](https://ieeexplore.ieee.org/document/11071329)][[arXiv](https://arxiv.org/abs/2501.12983)][[Code](https://github.com/xuanyv/LLM4WM)]
-10. Jianan Zhang, Zhiwei Wei, **Boxun Liu**, Xiayi Wang, Yong Yu, and Rongqing Zhang, "Cloud-Edge-Terminal Collaborative AIGC for Autonomous Driving," **IEEE Wireless Communications**, vol. 31, no. 4, pp. 40-47, Aug. 2024.
-11. Xiang Cheng, Weibo Wen, Haotian Zhang, **Boxun Liu**, Zonghui Yang, Jianan Zhang, and Xuesong Cai, "Embodied Intelligent Wireless (EIW): Synesthesia of Machines Empowered Wireless Communications," accepted for **IEEE Wireless Communications**, 2025. [[arXiv](https://arxiv.org/abs/2511.22845)]
-12. Xiang Cheng, Ziwei Huang, Lu Bai, Haotian Zhang, Mingran Sun, **Boxun Liu**, Sijiang Li, Jianan Zhang, and Minson Lee, "M3SC: A generic dataset for mixed multi-modal (MMM) sensing and communication integration," **China Communications**, vol. 20, no. 11, pp. 13-29, Nov. 2023.
-13. **Boxun Liu**, Yong Deng, and Kang Hao Cheong, "An improved multisource data fusion method based on a novel divergence measure of belief function", **Engineering Applications of Artificial Intelligence**, vol. 111, pp. 104834, May 2022.
+10. Xuanyu Liu, Shijian Gao, **Boxun Liu**, Xiang Cheng, and Liuqing Yang, "WiFo-MiSAC: A Wireless Foundation Model for Multimodal Sensing and Communication Integration via Synesthesia of Machines (SoM)", accepted for **IEEE Transactions on Neural Networks and Learning Systems**, 2026. [[arXiv](https://arxiv.org/abs/2604.18255)]
+11. Jianan Zhang, Zhiwei Wei, **Boxun Liu**, Xiayi Wang, Yong Yu, and Rongqing Zhang, "Cloud-Edge-Terminal Collaborative AIGC for Autonomous Driving," **IEEE Wireless Communications**, vol. 31, no. 4, pp. 40-47, Aug. 2024.
+12. Xiang Cheng, Weibo Wen, Haotian Zhang, **Boxun Liu**, Zonghui Yang, Jianan Zhang, and Xuesong Cai, "Embodied Intelligent Wireless (EIW): Synesthesia of Machines Empowered Wireless Communications," accepted for **IEEE Wireless Communications**, 2025. [[arXiv](https://arxiv.org/abs/2511.22845)]
+13. Xiang Cheng, Ziwei Huang, Lu Bai, Haotian Zhang, Mingran Sun, **Boxun Liu**, Sijiang Li, Jianan Zhang, and Minson Lee, "M3SC: A generic dataset for mixed multi-modal (MMM) sensing and communication integration," **China Communications**, vol. 20, no. 11, pp. 13-29, Nov. 2023.
+14. **Boxun Liu**, Yong Deng, and Kang Hao Cheong, "An improved multisource data fusion method based on a novel divergence measure of belief function", **Engineering Applications of Artificial Intelligence**, vol. 111, pp. 104834, May 2022.
  
 ## Conferences
 1. **Boxun Liu**, Shijian Gao, Zonghui Yang, and Xiang Cheng, "Beam Pattern Modulation Embedded mmWave Hybrid Transceiver Design Towards ISAC", in Proceedings of IEEE Vehicular Technology (**VTC-Spring**), 2024.
